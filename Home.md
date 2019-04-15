@@ -2,6 +2,8 @@
 
 FHIRFilter is a RESTful API service to provide filtering service from data element level to resource level. The API document is available in https://apps.hdap.gatech.edu/fhirfilter 
 
+[Video Tutorial](https://youtu.be/ZF56AXQpgj8)
+
 ## JSON Filter Configuration
 Filter is defined using JSON. Please see the below for a template.
 
